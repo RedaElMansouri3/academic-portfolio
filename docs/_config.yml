@@ -1,0 +1,13 @@
+title: "Reda El Mansouri"
+tagline: "Robotics · Computer Vision · Embedded Systems"
+description: Mechatronics and robotics M.Sc. student focused on applied robotics, computer vision and embedded systems.
+theme: minima
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+markdown: kramdown
+kramdown:
+  input: GFM
+baseurl: '/academic-portfolio'
+url: 'https://redaelmansouri3.github.io'

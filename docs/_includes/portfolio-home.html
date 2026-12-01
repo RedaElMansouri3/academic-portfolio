@@ -1,0 +1,139 @@
+{% assign profile = site.data.profile %}
+{% assign t = site.data.i18n.en %}
+
+<main class="portfolio-page">
+  <section class="portfolio-hero" id="about">
+    <div class="portfolio-hero__inner">
+      <div class="hero-copy">
+        <div class="hero__eyebrow">{{ profile.eyebrow }}</div>
+        <h1>{{ profile.name }}</h1>
+        <h2>{{ profile.role }} <span>focused on {{ profile.specialty }}.</span></h2>
+        <p class="hero__intro">{{ profile.intro }}</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">Explore projects <span aria-hidden="true">↓</span></a>
+          <a href="#cv" class="btn btn--secondary">Download CV</a>
+          <a href="{{ profile.github }}" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub ↗</a>
+        </div>
+        <div class="hero__availability"><span class="status-dot"></span>{{ profile.availability }}</div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Engineering focus">
+        <div class="hero-panel__header">
+          <div>
+            <div class="hero-panel__label">Current focus</div>
+            <strong class="hero-panel__headline">Engineering in practice</strong>
+          </div>
+          <div class="hero-panel__mark">RM</div>
+        </div>
+        {% for item in profile.focus %}
+        <div class="hero-panel__item hero-panel__item--static">
+          <span>{{ item.title }}</span>
+          <strong>{{ item.detail }}</strong>
+        </div>
+        {% endfor %}
+        <div class="hero-panel__footer">
+          {% for language in profile.languages %}<span>{{ language }}</span>{% endfor %}
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="portfolio-section projects-section" id="projects">
+    <div class="section-heading section-heading--split">
+      <div>
+        <span class="section-kicker">{{ t.projects.kicker }}</span>
+        <h2>{{ t.projects.title }}</h2>
+        <p>{{ t.projects.description }}</p>
+      </div>
+      <span class="project-count">{{ site.data.projects.size }} {{ t.projects.count }}</span>
+    </div>
+    <div class="grid grid--featured">
+      {% for p in site.data.projects %}{% include card.html p=p %}{% endfor %}
+    </div>
+  </section>
+
+  <section class="portfolio-section skills-section" id="skills">
+    <div class="section-heading">
+      <span class="section-kicker">02 / Technical stack</span>
+      <h2>Skills &amp; engineering tools</h2>
+      <p>Tools and methods used across robotics, embedded and software projects.</p>
+    </div>
+    <div class="skills-grid">
+      {% for group in profile.skills %}
+      <article class="skills-group">
+        <h3>{{ group.title }}</h3>
+        <ul>{% for skill in group.items %}<li>{{ skill }}</li>{% endfor %}</ul>
+      </article>
+      {% endfor %}
+      <article class="skills-group">
+        <h3>Languages</h3>
+        <ul>{% for language in profile.languages %}<li>{{ language }}</li>{% endfor %}</ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-section background-section" id="experience">
+    <div class="section-heading">
+      <span class="section-kicker">03 / Experience</span>
+      <h2>Engineering experience</h2>
+    </div>
+    <div class="timeline">
+      {% for job in profile.experience %}
+      <article class="timeline-item">
+        <div class="timeline-item__date">{{ job.period }}</div>
+        <div class="timeline-item__content">
+          <h3>{{ job.title }}</h3>
+          <p class="timeline-item__meta">{{ job.company }} · {{ job.location }}</p>
+          <ul class="timeline-list">{% for bullet in job.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="portfolio-section education-section" id="education">
+    <div class="section-heading">
+      <span class="section-kicker">04 / Education</span>
+      <h2>Education</h2>
+    </div>
+    <div class="education-grid">
+      {% for item in profile.education %}
+      <article class="education-card">
+        <span class="education-card__period">{{ item.period }}</span>
+        <h3>{{ item.degree }}</h3>
+        <p class="timeline-item__meta">{{ item.institution }} · {{ item.location }}</p>
+        <p>{{ item.detail }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="cv">
+    <div class="cv-box">
+      <div>
+        <span class="section-kicker">Curriculum vitae</span>
+        <h2>CV &amp; résumé</h2>
+        <p>Download my résumé in English or German.</p>
+      </div>
+      <div class="cv-actions">
+        <a href="{{ profile.cv_english | relative_url }}" class="btn btn--primary" target="_blank" rel="noopener">English CV ↓</a>
+        <a href="{{ profile.cv_german | relative_url }}" class="btn btn--secondary" target="_blank" rel="noopener">Lebenslauf auf Deutsch ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="contact">
+    <div class="contact-card">
+      <div class="contact-card__copy">
+        <span class="section-kicker">05 / Contact</span>
+        <h2>Let’s build useful engineering systems.</h2>
+        <p>{{ profile.location }} · Open to robotics, embedded systems and computer vision opportunities.</p>
+      </div>
+      <div class="hero__actions contact-card__actions">
+        <a href="mailto:{{ profile.email }}" class="btn btn--primary">Email me</a>
+        <a href="{{ profile.linkedin }}" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">LinkedIn ↗</a>
+        <a href="{{ profile.github }}" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>

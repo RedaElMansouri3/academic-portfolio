@@ -1,0 +1,88 @@
+name: Reda El Mansouri
+initials: RM
+role: M.Sc. Student · Mechatronics & Robotics
+specialty: Robotics, computer vision & embedded systems
+eyebrow: Robotics · Computer Vision · Embedded Systems
+intro: >
+  M.Sc. student focused on applied robotics and embedded systems. I build
+  practical systems across robot perception, human-robot interaction,
+  embedded instrumentation and engineering automation.
+availability: Open to working-student roles, internships and Master's thesis projects
+location: Sachsen bei Ansbach, Bavaria, Germany
+email: reda.elmansouri9234@gmail.com
+github: https://github.com/RedaElMansouri3
+linkedin: https://www.linkedin.com/in/reda-elmansouri/
+cv_english: /assets/cv-english.pdf
+cv_german: /assets/cv-deutsch.pdf
+focus:
+  - title: Robot perception & control
+    detail: ToF pose estimation, RANSAC/SVD and velocity-jog control
+  - title: Human-robot interaction
+    detail: Offline reception, German speech interfaces and study systems
+  - title: Embedded systems
+    detail: Real-time sensing, communication and device integration
+languages:
+  - English · Fluent
+  - French · Fluent
+  - German · Basic
+skills:
+  - title: Programming
+    items: [C/C++, Python, Java, Assembly, R]
+  - title: Embedded systems
+    items: [Arduino, RTOS, Raspberry Pi, Embedded Linux, TIA Portal, STM32, CAN, UART, SPI, I2C]
+  - title: EDA & simulation
+    items: [VHDL, MATLAB/Simulink, KiCad, OrCAD, Proteus]
+  - title: Robotics & computer vision
+    items: [ROS 2, ToF sensing, RANSAC/SVD, Pose estimation, Sensor fusion, OpenCV, TensorFlow]
+  - title: Software & data
+    items: [NumPy, Flask, SQLite, LabVIEW, MQTT, Node-RED]
+experience:
+  - title: Working Student · Robotics Research Assistant
+    company: Hochschule Schmalkalden
+    period: Nov 2025 – Nov 2026
+    location: Schmalkalden, Germany
+    bullets:
+      - Built an offline robot receptionist with LBPH face recognition, German speech recognition and synthesis, an on-device language model and a staff booking dashboard. Verified core functions during a network-disconnection test.
+      - Developed an acceptance-study platform synchronizing laptop, VR and physical-robot conditions with comfort ratings, wearable signals and video.
+      - Implemented seven-sensor ToF pose estimation with RANSAC/SVD, reducing in-plane angle error from 4.70° to 2.18° across eight orientations under 3 mm range noise.
+      - Refined simulated velocity-jog control, reducing command reversals from 204 to 24 per 300 frames.
+  - title: Electrical Engineering Intern
+    company: Doodle Studios
+    period: Jun 2025 – Sep 2025
+    location: Kenitra, Morocco
+    bullets:
+      - Built a Python tool that checks KiCad boards against 10 design rules and tested it across five boards, cutting review time from about 30 minutes to under one minute per board.
+  - title: Electrical Engineering Intern
+    company: ALTEN
+    period: Jun 2024 – Sep 2024
+    location: Rabat, Morocco
+    bullets:
+      - Modelled and simulated MPC for adaptive cruise control and lane keeping in MATLAB/Simulink, keeping lateral error below 0.2 m and speed error within 5% across six scenarios.
+  - title: Electrical Engineering Intern
+    company: ALTEN
+    period: Aug 2023 – Sep 2023
+    location: Rabat, Morocco
+    bullets:
+      - Designed an adjustable interval clock in Simulink, generated C code and verified 10 test cases with timing error under 1 ms.
+  - title: Engineering Intern
+    company: Caisse de Dépôt et de Gestion (CDG)
+    period: Jul 2023 – Aug 2023
+    location: Rabat, Morocco
+    bullets:
+      - Mapped a weekly reporting process and automated Excel consolidation with Python, reducing about two hours of manual work to about 10 minutes.
+education:
+  - degree: M.Sc. · Mechatronics & Robotics
+    institution: Hochschule Schmalkalden
+    period: Oct 2026 – Mar 2028
+    location: Schmalkalden, Germany
+    detail: Graduate studies focused on applied robotics and embedded systems.
+  - degree: Electrical Engineering · Exchange Studies
+    institution: Hochschule Schmalkalden
+    period: Oct 2025 – Oct 2026
+    location: Schmalkalden, Germany
+    detail: International engineering exchange studies.
+  - degree: M.Sc. · Electrical Engineering, Embedded Systems
+    institution: National School of Applied Sciences (ENSA Kénitra)
+    period: Sep 2021 – Sep 2026
+    location: Kenitra, Morocco
+    detail: Engineering studies in embedded systems and electrical engineering.

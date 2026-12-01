@@ -1,0 +1,28 @@
+en:
+  header:
+    projects: Projects
+    skills: Skills
+    experience: Experience
+    education: Education
+    cv: CV
+    contact: Contact
+    theme: Theme
+    home: Reda El Mansouri · Home
+    navigation: Main navigation
+    menu: Open navigation menu
+  projects:
+    kicker: Selected engineering work
+    title: Projects
+    description: Robotics, computer vision, embedded systems and engineering automation.
+    count: projects
+    card:
+      topics: Technologies
+      repo: View code
+      robotics: Robotics & control
+      embedded: Embedded systems
+      automation: EDA & automation
+      control: Control systems
+      vision: Computer vision
+      iot: IoT & telemetry
+  footer:
+    tagline: Robotics · Vision · Embedded Systems

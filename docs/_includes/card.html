@@ -1,0 +1,33 @@
+{% assign p = include.p %}
+{% assign t = site.data.i18n.en %}
+{% assign category_label = t.projects.card[p.category] | default: p.category | capitalize %}
+<article class="card project-card" data-cat="{{ p.category }}">
+  <div class="card__thumb card__thumb--{{ p.category }}" aria-hidden="true">
+    <div class="card__visual">
+      <span class="card__visual-mark">{{ p.visual }}</span>
+      <span class="card__visual-category">{{ category_label }}</span>
+    </div>
+    <span class="card__visual-index">PROJECT {{ forloop.index }}</span>
+  </div>
+  <div class="card__body">
+    <div class="card__tags"><span class="tag tag--cat">{{ category_label }}</span></div>
+    <h3 class="card__title">{{ p.title }}</h3>
+    <p class="card__meta">{{ p.summary }}</p>
+    {% if p.outcomes %}
+    <ul class="card__outcomes">
+      {% for outcome in p.outcomes %}<li>{{ outcome }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    {% if p.tags %}
+    <ul class="card__skill-tags" aria-label="{{ t.projects.card.topics }}">
+      {% for tag in p.tags %}<li>{{ tag }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    {% if p.repo or p.private_note %}
+    <div class="card__actions">
+      {% if p.repo %}<a class="btn primary" href="{{ p.repo }}" target="_blank" rel="noopener noreferrer">{{ t.projects.card.repo }} ↗</a>{% endif %}
+      {% if p.private_note %}<span class="project-private-note">{{ p.private_note }}</span>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</article>

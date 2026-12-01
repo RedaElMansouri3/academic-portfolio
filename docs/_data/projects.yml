@@ -1,0 +1,99 @@
+- title: ToF-Based Card Hand-Over & Jog Control
+  category: robotics
+  visual: ToF / 07
+  summary: Seven-sensor time-of-flight pose estimation with RANSAC/SVD plane fitting and filtered robotic-arm velocity-jog control.
+  outcomes:
+    - Reduced in-plane angle error from 4.70° to 2.18° across eight orientations under 3 mm range noise.
+    - Cut arm-command reversals from 204 to 24 per 300 frames in simulation.
+  tags: [Python, ToF sensing, RANSAC/SVD, ROS 2]
+  repo: https://github.com/RedaElMansouri3/AN-EXPERIMENTAL-STUDY-OF-HUMAN-ROBOT-INTERACTION-ACCEPTANCE-IN-HEALTHCARE-ROBOTICS-
+
+- title: Offline Robot Receptionist & HRI Platform
+  category: robotics
+  visual: HRI / AI
+  summary: An autonomous reception system combining face recognition, German speech interfaces, an on-device language model and a staff booking dashboard.
+  outcomes:
+    - Verified core reception and booking functions during complete network disconnection.
+    - Synchronized laptop, VR and physical-robot study conditions with comfort ratings, wearable signals and video.
+  tags: [OpenCV, On-device LLM, German STT/TTS, Flask, SQLite]
+  repo: https://github.com/RedaElMansouri3/AN-EXPERIMENTAL-STUDY-OF-HUMAN-ROBOT-INTERACTION-ACCEPTANCE-IN-HEALTHCARE-ROBOTICS-
+
+- title: Real-Time ECG Simulator & Analyzer
+  category: embedded
+  visual: ECG / DSP
+  summary: An embedded biomedical instrumentation pipeline streaming 10,000 ECG samples over UART to LabVIEW for filtering, FFT analysis and alerts.
+  outcomes:
+    - Modelled an isolated analog front end and a 49.79 Hz Twin-T notch filter.
+    - Added live harmonic analysis, R-peak audio alerts and timestamped data logging.
+  tags: [Arduino C++, LabVIEW, MATLAB, UART]
+  repo: https://github.com/RedaElMansouri3/ECG-Signal-Simulator-Analyzer
+
+- title: KiCad PCB Automated Error Checking Tool
+  category: automation
+  visual: PCB / DRC
+  summary: A Python verification tool that parses KiCad layouts and checks 10 electrical and manufacturing design rules.
+  outcomes:
+    - Cut board review time from about 30 minutes to under one minute.
+    - Tested across five PCB designs during an electrical engineering internship.
+  tags: [Python, KiCad, Design rules, Automation]
+  private_note: Internship project · no public repository
+
+- title: Model Predictive Control for ACC & LKA
+  category: control
+  visual: MPC / 20
+  summary: An integrated adaptive cruise control and lane keeping controller modelled and simulated in MATLAB/Simulink with a 20-step prediction horizon.
+  outcomes:
+    - Kept lateral tracking error below 0.2 m across six driving scenarios.
+    - Kept speed tracking error within 5% under changing lead-vehicle speeds.
+  tags: [MATLAB, Simulink, MPC, Vehicle dynamics]
+  private_note: Internship project · no public repository
+
+- title: Multi-EEPROM Smart Energy Meter
+  category: embedded
+  visual: RMS / I²C
+  summary: A real-time energy meter computing voltage, current, active power, energy and frequency with LCD telemetry and paged I²C storage.
+  outcomes:
+    - Displayed live RMS and power measurements, with periodic non-volatile logging.
+    - Routed storage across eight EEPROM devices with automatic bank rollover.
+  tags: [Embedded C, RTOS, I²C, EEPROM, Power measurement]
+  repo: https://github.com/RedaElMansouri3/Smart-meter
+
+- title: Raspberry Pi Time-Lapse & Intrusion Surveillance
+  category: embedded
+  visual: RPi / GPIO
+  summary: Raspberry Pi systems for scheduled construction-site time-lapse capture and dual-zone door/PIR intrusion detection.
+  outcomes:
+    - Automated timestamped image capture and FTP uploads for long-term monitoring.
+    - Combined door and motion sensors with GPIO-controlled alarms, lighting and burst photography.
+  tags: [Raspberry Pi, Python, Embedded Linux, GPIO]
+  repo: https://github.com/RedaElMansouri3/RPi-Time-Lapse-Intrusion-Surveillance
+
+- title: Football Player Detection & Team Classification
+  category: vision
+  visual: CV / AI
+  summary: A real-time vision pipeline for detecting players, tracking identities across frames and classifying teams by jersey color.
+  outcomes:
+    - Combined object detection with frame-to-frame tracking.
+    - Rendered player IDs and team assignments over match footage.
+  tags: [Python, OpenCV, TensorFlow, Object tracking]
+  repo: https://github.com/RedaElMansouri3/Football-Player-Detection-Team-Classification
+
+- title: Cyclist Geolocation & MQTT Platform
+  category: iot
+  visual: GPS / MQTT
+  summary: A live location-sharing system combining an Android client, MQTT messaging, Node-RED and a Leaflet/OpenStreetMap dashboard.
+  outcomes:
+    - Sent GPS coordinates and altitude to a live map dashboard.
+    - Added one-tap emergency and peer location sharing for long-distance cycling.
+  tags: [MQTT, Node-RED, GPS, Android, Leaflet]
+  repo: https://github.com/RedaElMansouri3/GeoLocation-App
+
+- title: Real-Time Weather Station & Logger
+  category: embedded
+  visual: WX / UART
+  summary: An Arduino environmental station streaming sensor readings over UART to a Java desktop client and SQL database.
+  outcomes:
+    - Built a serial link between the microcontroller and desktop application.
+    - Logged readings for later queries and trend analysis.
+  tags: [Arduino C++, Java, UART, SQL]
+  repo: https://github.com/RedaElMansouri3/Weather-Station
